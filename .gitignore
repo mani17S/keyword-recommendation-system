@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.png
+!results/*.png
+*.jpeg
+~$*
+*.pptx
+make_ppt.py
+!slides/*.pptx
+reports/
+research_notes/
